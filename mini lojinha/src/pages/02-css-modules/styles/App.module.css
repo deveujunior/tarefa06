@@ -1,0 +1,30 @@
+@import './tokens.css';
+
+.main {
+  display: grid;
+  gap: var(--space-md);
+  padding: var(--space-xl) var(--space-md);
+  padding-top: 80px; /* Espaço para a navbar fixa */
+}
+
+/* Breakpoints */
+@media (max-width: 480px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+  .main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .main {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (min-width: 1025px) {
+  .main {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

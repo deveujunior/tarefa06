@@ -1,0 +1,37 @@
+/* Tokens de design para cores, espaçamento, etc. */
+:root {
+  /* Cores - Claro */
+  --color-primary: #007bff;
+  --color-text: #212529;
+  --color-background: #f8f9fa;
+  --color-card-background: #ffffff;
+  --color-border: #dee2e6;
+  --color-shadow: rgba(0, 0, 0, 0.1);
+
+  /* Cores - Escuro */
+  --color-dark-primary: #3d92ff;
+  --color-dark-text: #f8f9fa;
+  --color-dark-background: #121212;
+  --color-dark-card-background: #1e1e1e;
+  --color-dark-border: #333333;
+  --color-dark-shadow: rgba(255, 255, 255, 0.1);
+
+  /* Outros tokens */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  --border-radius: 8px;
+  --transition-duration: 200ms;
+}
+
+[data-theme="dark"] {
+  --color-primary: var(--color-dark-primary);
+  --color-text: var(--color-dark-text);
+  --color-background: var(--color-dark-background);
+  --color-card-background: var(--color-dark-card-background);
+  --color-border: var(--color-dark-border);
+  --color-shadow: var(--color-dark-shadow);
+}

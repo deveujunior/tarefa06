@@ -1,0 +1,53 @@
+@import './tokens.css';
+
+/* Keyframes para a animação */
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--color-border) 25%, var(--color-background) 50%, var(--color-border) 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+  border-radius: var(--border-radius);
+  /* Propriedades para evitar layout shift */
+  height: 100%;
+}
+
+[data-theme="dark"] .skeleton {
+  background: linear-gradient(90deg, #333333 25%, #1e1e1e 50%, #333333 75%);
+  background-size: 200% 100%;
+}
+
+.skeletonImage {
+  padding-top: 100%;
+}
+.skeletonTitle {
+  height: 1.2em;
+  width: 80%;
+  margin-top: var(--space-md);
+}
+.skeletonPrice {
+  height: 1.5em;
+  width: 60%;
+  margin-top: var(--space-sm);
+}
+.skeletonRating {
+  height: 1em;
+  width: 40%;
+  margin-top: var(--space-sm);
+}
+.skeletonTag {
+  height: 1em;
+  width: 30%;
+  margin-top: var(--space-sm);
+}
+.skeletonButton {
+  height: 40px;
+  margin-top: var(--space-md);
+}
